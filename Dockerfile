@@ -10,7 +10,6 @@ COPY templates/ templates/
 
 EXPOSE 5000
 
-# Run as a non-root user for good hygiene, even though this is a toy app.
 RUN useradd -m ctfuser
 USER ctfuser
 
